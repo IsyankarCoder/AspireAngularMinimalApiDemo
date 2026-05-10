@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AngularDemo/AngularDemo.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="AspireAngularMİnimalApiDemo.AppHost/AspireAngularMİnimalApiDemo.AppHost.csproj" />
+  <Project Path="AspireAngularMİnimalApiDemo.ServiceDefaults/AspireAngularMİnimalApiDemo.ServiceDefaults.csproj" />
+</Solution>
